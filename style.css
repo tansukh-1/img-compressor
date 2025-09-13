@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 100vw;
+}
+#container {
+min-height: 100vh;
+  width: 100vw;
+  background: #00ffeaff;
+}
+#imgSelect {
+  background: #FF007F;
+  padding:18px 28px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  border-radius:10px;
+  margin-top:50px;
+  font-weight: 600;
+  font-size:20px;
+  color:white;
+  border: 2px solid #FF007F;
+}
+#imgSelect:hover{
+  transition: all 0.4s linear;
+background: #00ffeaff;
+color: #FF007F;
+}
+
+#navBar {
+  background: #00ffeaff;
+  height: 70px;
+  padding-left: 30px;
+box-shadow:   0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 30px;
+  position: sticky;
+  top: 0;
+}
+#main {
+  width:100%;
+  max-height: 400vh;
+  padding-top: 50px;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+ background-color: #00ffeaff;
+ background-image: url('public/compbg2.webp');
+ background-size: cover;
+ background-repeat: no-repeat;
+ background-position: center top;
+}
+.logo{
+ 
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+
+  font-size:25px;
+}
+#heading1 {
+  color: #527a6bff;
+  display: inline-block;
+  text-align: center;
+}
+#heading1 > span {
+  color:#F5F5F5;
+}
+#compressBtn {
+    margin-top:50px;
+    background:  #007FFF;
+     border-radius:10px;
+  margin-top:50px;
+  padding:18px 28px;
+  font-weight: 600;
+  font-size:20px;
+   border: 2px solid #007FFF;
+   color: white;
+   position: relative;
+}
+#compressBtn:hover{
+  background: #00ffeaff;
+color: #007FFF;
+}
+#compPreDiv{
+  width: 400px;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 100px;
+}
+#uploadPre{
+  width: 400px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 100px;
+}
+#infoSpan,#infoSpanAf{
+  padding: 10px 30px;
+  text-align: center;
+  display: inline-block;
+  border-radius:10px 10px 0 0;
+  font-weight: bold;
+ /* color: #009E96;*/
+ color: #F5F5F5;
+  font-size: 25px;
+}
+.sizeDiv{
+   display: inline-block;
+   margin-bottom: 10px;
+   font-size: 20px;
+   /*color: #696969;*/
+   color: #000000;
+}
+#impoInfo{
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+#impoInfoDiv{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.impoInfoBox{
+  width: 390px;
+  height: 200px;
+  /*background-color: #00ffea;*/
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  /*border: 0.5px solid #0095FF;*/
+    border: 1px solid rgba(255, 255, 255, 0.8);
+backdrop-filter: blur(2px) saturate(180%);
+
+  margin-bottom: 20px;
+  border-radius: 10px;
+  justify-content: space-between;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
+              inset 0 4px 20px rgba(255, 255, 255, 0.3);
+}
+.impoInfoBox::after{
+  content: ' ';
+  position: absolute;
+  top:0;
+  left:0;
+  width: 100%;
+  height: 100%;
+  background: rgba('255, 255, 255, 0.1');
+  border-radius: 10px;
+  box-shadow: inset -10px -8px 0px -11px rgba('255, 255, 255, 1'), inset 0px -9px 0px -8px rgba('255, 255, 255, 1');
+  opacity: 0.6;
+  z-index: -1;
+  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
+}
+#impoInfo > h2 {
+  margin-bottom: 50px;
+  color:#4a4a4a;
+}
+.impoInfoBox > svg {
+  padding-top: 20px;
+  
+  
+}
+.impoInfoBox > p{
+  margin-bottom: 40px;
+  
+  /*color:#008080;*/
+  color: #424242;
+}
+.impoInfoBoxFirst > p{
+margin-left: 30px;
+font-size: 18px;
+}
+#download{
+  border: 2px solid #007FFF;
+  color: #007FFF;
+  /*background-color: #00C8FF;*/
+  margin-top:15px;
+  border-radius: 5px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  gap: 5px;
+  order: 2;
+  
+}
+#download:hover{
+box-shadow: 1px 1px 10px -1px #007FFF;
+}
+#loadingUpload{
+  position: absolute;
+  display: none;
+}
+#loadingComp {
+  position: absolute;
+  top: 25%;
+  left: 40%;
+}
+#hamburger {
+  border: none;
+  background: transparent;
+  outline: none; 
+  appearance: none; 
+  -webkit-appearance: none; 
+  -moz-appearance: none;
+}
+#crossIcon{
+  display: none;
+}
