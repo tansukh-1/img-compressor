@@ -5,7 +5,7 @@ const upload = document.getElementById("upload");
   const infoSpan = document.getElementById("infoSpan");
   const sizeSpan = document.getElementById("sizeSpan");
   const loadingComp = document.getElementById("loadingComp");
-  const loadingUpload = document.getElementById("loadingUpload")
+  const loadingUpload = document.getElementById("loadingUpload");
   console.log("im up", uploadPre, "im copm",compPreDiv)
   let imageFile;
 
@@ -54,8 +54,9 @@ compPreDiv.style.display = "flex";
         canvas.width = img.width;
         canvas.height = img.height;
         ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-
-        // compress करके blob generate करो
+/*const impoInfo = document.getElementById("impoInfo");
+impoInfo.style.marginTop = "25%";*/
+       
         canvas.toBlob(
           (blob) => {
             const url = URL.createObjectURL(blob);
@@ -63,7 +64,7 @@ const sizeSpanAf = document.getElementById("sizeSpanAf");
 const afSize = blob.size;
 const compPresentSize = convertSize(afSize)
 sizeSpanAf.innerHTML = compPresentSize;
-            // hidden <a> बनाओ और auto-click करो
+            
             const copmPreImg = document.createElement("img");
             copmPreImg.src = url;
             copmPreImg.id = "copmPreImg";
