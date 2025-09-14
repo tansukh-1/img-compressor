@@ -110,6 +110,7 @@ console.log("size", nowSize)
 }
 
 function menuControler() {
+  const menu = document.getElementById("menu")
   const hamburger = document.getElementById("hamburger");
   const hamburgerIcon = document.getElementById("hamburgerIcon");
   const crossIcon = document.getElementById("crossIcon");
@@ -117,11 +118,16 @@ function menuControler() {
   if(crossIcon.style.display == "none") {
     crossIcon.style.display = "inline-block";
     hamburgerIcon.style.display = "none";
+    menu.style.display = "flex";
+    menu.classList.remove("slideOut");
+    menu.classList.add("slideIn");
     console.log("run",crossIcon.style.display)
   }
    else {
      crossIcon.style.display = "none";
     hamburgerIcon.style.display = "inline-block";
+    menu.classList.remove("slideIn");
+    menu.classList.add("slideOut");
   }
 }
 
