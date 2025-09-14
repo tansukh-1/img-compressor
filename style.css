@@ -68,10 +68,11 @@ filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
 #main {
   width:100%;
   max-height: 400vh;
-  padding-top: 50px;
+  padding-top: 90px;
   display:flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
  background-color: #00ffeaff;
  background-image: url('public/compbg2.webp');
  background-size: cover;
@@ -97,6 +98,7 @@ filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
   color: #527a6bff;
   display: inline-block;
   text-align: center;
+  
 }
 #heading1 > span {
   color:#F5F5F5;
@@ -114,24 +116,32 @@ filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
    position: relative;
 }
 #compressBtn:hover{
+  transition: all 0.4s linear;
   background: #00ffeaff;
 color: #007FFF;
 }
 #compPreDiv{
-  width: 400px;
-  height: 600px;
+ /* width: 400px;
+  height: 600px;*/
+  width: 100%;
+  height: 150%;
   display: flex;
   align-items: center;
   flex-direction: column;
   margin-top: 100px;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 #uploadPre{
-  width: 400px;
+  width: 100%;
+  height: 150%;
   display: flex;
   align-items: center;
   flex-direction: column;
   justify-content: center;
   margin-top: 100px;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 #infoSpan,#infoSpanAf{
   padding: 10px 30px;
@@ -155,17 +165,26 @@ color: #007FFF;
   display: flex;
   flex-direction: column;
   align-items: center;
-  
+  width: 100vw;
+  height: 100%;
 }
 #impoInfoDiv{
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  padding-left: 10px;
+  padding-right: 10px;
+  width: 100%;
+  height: 100%;
 }
 .impoInfoBox{
-  width: 390px;
-  height: 200px;
+  /*width: 390px;
+  height: 200px;*/
+  width: 100%;
+  height: 48%;
+
+  aspect-ratio: 16 / 9;
   /*background-color: #00ffea;*/
     display: flex;
   flex-direction: column;
@@ -319,7 +338,16 @@ gap: 40px;
   border: 2px solid #FF007F;
   cursor: pointer;
 }
-
+#uploadImgPre{
+  width: 100%;
+  height: 120%;
+  object-fit: contain;
+}
+#copmPreImg{
+   width: 100%;
+  height: 120%;
+  object-fit: contain;
+}
 .slideIn{
 animation: slideIn 1s linear;
 }
@@ -348,4 +376,110 @@ color: #FF007F;
     transform: translateX(100%);
     display: none;
   }
+}
+@media screen and (min-width:500px) {
+ 
+  #uploadImgPre,#copmPreImg{
+    width:480px;
+  }
+  .impoInfoBox{
+    width: 480px;
+  }
+  #heading1{
+    margin-left: 10px;
+  margin-right: 10px;
+  }
+}
+@media screen and (min-width:1000px) {
+  #impoInfo{
+    margin-top: 25%;
+    justify-content: center;
+  }
+  #impoInfoDiv{
+  display: flex;
+  flex-direction: row;
+    gap: 10px;
+  }
+  .impoInfoBox{
+    width: 290px;
+  }
+  .impoInfoBoxFirst > p{
+margin-left: 20px;
+margin-right: 20px;
+margin-bottom: 35px;
+}
+.impoInfoBox > p{
+  font-size: 14px;
+}
+#main{
+  padding-top: 100px;
+  padding-bottom: 300px;
+}
+#imgSelect{
+  margin-top: 90px;
+}
+#main{
+  background-position: 0% 0%;
+}
+#impoInfo > h2{
+  font-size: 30px;
+}
+}
+@media screen and (min-width:1100px) {
+  
+  #impoInfoDiv{
+    gap: 20px;
+  }
+  
+}
+@media screen and (min-width:1120px) {
+   #impoInfoDiv{
+    gap: 25px;
+  }
+  .impoInfoBox{
+    width: 300px;
+  }
+  #impoInfo > h2{
+    margin-bottom: 130px;
+  }
+}
+@media screen and (min-width:1155px) {
+  .impoInfoBox{
+    width: 330px;
+  }
+}
+@media screen and (min-width:1400px) {
+  .impoInfoBox{
+width: 390px;
+  }
+  .impoInfoBox > p{
+  font-size: 16px;
+}
+.impoInfoBox > svg{
+ width: 90px;
+ height: 90px;
+}
+}
+@media screen and (min-width:1455px) {
+   #impoInfoDiv{
+    gap: 30px;
+  }
+  .impoInfoBox{
+width: 420px;
+  }
+  .impoInfoBox > p{
+  font-size: 18px;
+}
+}
+@media screen and (min-width:1600px) {
+  .impoInfoBox{
+width: 460px;
+  }
+  .impoInfoBox > p{
+  font-size: 20px;
+}
+.impoInfoBox > svg{
+  width: 100px;
+  height: 100px;
+}
 }

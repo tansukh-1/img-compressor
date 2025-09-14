@@ -20,9 +20,10 @@ const upload = document.getElementById("upload");
      
      loadingComp.style.display = "none"
             uploadImgPre.src = URL.createObjectURL(imageFile);
-              uploadImgPre.style.width = "400px";
-            uploadImgPre.style.height = "500px";
-            uploadImgPre.style.objectFit = "contain";
+            uploadImgPre.id = "uploadImgPre"
+             /* uploadImgPre.style.width = "100%";
+            uploadImgPre.style.height = "120%";
+            uploadImgPre.style.objectFit = "contain";*/
             const beSize = imageFile.size;
             const presentSize = convertSize(beSize);
            uploadImgPre.onload = () => {
@@ -65,9 +66,10 @@ sizeSpanAf.innerHTML = compPresentSize;
             // hidden <a> बनाओ और auto-click करो
             const copmPreImg = document.createElement("img");
             copmPreImg.src = url;
-            copmPreImg.style.width = "400px";
-            copmPreImg.style.height = "500px";
-            copmPreImg.style.objectFit = "contain";
+            copmPreImg.id = "copmPreImg";
+            /*copmPreImg.style.width = "100%";
+            copmPreImg.style.height = "120%";
+            copmPreImg.style.objectFit = "contain";*/
             copmPreImg.onload = () => {
               loadingComp.style.display = "none"
             }
@@ -130,4 +132,3 @@ function menuControler() {
     menu.classList.add("slideOut");
   }
 }
-
