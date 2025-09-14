@@ -36,16 +36,34 @@ color: #FF007F;
 }
 
 #navBar {
-  background: #00ffeaff;
+  /*background: #00ffeaff;*/
+  width: 100vw;
   height: 70px;
   padding-left: 30px;
-box-shadow:   0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+background: rgba(0, 255, 234, 0.15);
+border: 1px solid rgba(0, 255, 234, 0.8);
+backdrop-filter: blur(2px) saturate(180%);
+box-shadow: 0px 8px 32px rgba(31, 38, 135, 0.2),inset 0px 4px 20px rgba(255, 255, 255, 0.3);
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding-right: 30px;
   position: sticky;
+  z-index: 1;
   top: 0;
+}
+#navBar::after{
+  content: " ";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+background: rgba(255, 255, 255, 0.1);
+box-shadow: inset -10px -8px 0 -11px rgba(255, 255, 255, 1),inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
+opacity: 0.6;
+z-index: -1;
+filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
 }
 #main {
   width:100%;
@@ -173,7 +191,7 @@ cursor: pointer;
   height: 100%;
   background: rgba('255, 255, 255, 0.1');
   border-radius: 10px;
-  box-shadow: inset -10px -8px 0px -11px rgba('255, 255, 255, 1'), inset 0px -9px 0px -8px rgba('255, 255, 255, 1');
+  box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1), inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
   opacity: 0.6;
   z-index: -1;
   filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
@@ -233,9 +251,7 @@ box-shadow: 1px 1px 10px -1px #007FFF;
   -moz-appearance: none;
 cursor: pointer;
 }
-#crossIcon{
-  display: none;
-}
+
 #menu{
 position: fixed;
 top: 68px;
@@ -243,7 +259,7 @@ width: 100%;
 height: 100vh;
 background: rgba(255, 255, 255, 0.15);
 border: 1px solid rgba(255, 255, 255, 0.8);
-backdrop-filter: blur(2px) saturate(180%);
+backdrop-filter: blur(5px) saturate(180%);
 box-shadow: 0px 8px 32px rgba(31, 38, 135, 0.2),inset 0px 4px 20px rgba(255, 255, 255, 0.3);
 display: none;
 align-items: flex-start;
