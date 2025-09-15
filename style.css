@@ -28,6 +28,7 @@ min-height: 100vh;
   font-size:20px;
   color:white;
   border: 2px solid #FF007F;
+  transition: all 0.4s linear;
 }
 #imgSelect:hover{
   transition: all 0.4s linear;
@@ -114,6 +115,7 @@ filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
    border: 2px solid #007FFF;
    color: white;
    position: relative;
+   transition: all 0.4s linear;
 }
 #compressBtn:hover{
   transition: all 0.4s linear;
@@ -200,6 +202,7 @@ cursor: pointer;
   justify-content: space-between;
   box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
               inset 0 4px 20px rgba(255, 255, 255, 0.3);
+              transition: all 0.6s linear;
 }
 .impoInfoBox::after{
   content: ' ';
@@ -214,6 +217,10 @@ cursor: pointer;
   opacity: 0.6;
   z-index: -1;
   filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
+}
+.impoInfoBox:hover{
+  transition: all 0.6s linear;
+  box-shadow: rgb(0, 255, 0) 1px 4px 5px -1px;
 }
 #impoInfo > h2 {
   margin-bottom: 50px;
@@ -247,9 +254,10 @@ font-size: 18px;
   font-weight: bold;
   gap: 5px;
   order: 2;
-  
+  transition: all 0.4s linear;
 }
 #download:hover{
+  transition: all 0.4s linear;
 box-shadow: 1px 1px 10px -1px #007FFF;
 }
 #loadingUpload{
@@ -316,9 +324,10 @@ width: 100%;
 color: #007FFF;
 padding-left: 20px;
 cursor: pointer;
+transition: all 0.4s linear;
 }
 .prTag:hover{
-  transition: all 0.2s linear;
+  transition: all 0.4s linear;
   color: #F5F5F5;
 }
 #slDiv{
@@ -337,6 +346,7 @@ gap: 40px;
   color: #F5F5F5;
   border: 2px solid #FF007F;
   cursor: pointer;
+  transition: all 0.4s linear;
 }
 #uploadImgPre{
   width: 100%;
