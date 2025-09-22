@@ -77,13 +77,11 @@ sizeSpanAf.innerHTML = compPresentSize;
             compPreDiv.appendChild(copmPreImg);
             const link = document.getElementById("download");
             link.href = url;
-            //link.download = "compressed.jpg";
+            link.download = "compressed.jpg";
             compPreDiv.appendChild(link);
-           // link.click();
-            //document.body.removeChild(link);
           },
           "image/jpeg",
-          0.6 // quality 60%
+          0.6 
         );
       };
     };
@@ -100,14 +98,7 @@ console.log("size", nowSize)
     return nowSize + "MB";
    }
    console.log("byts formula",(byts / 1000) + "KB","byts value",byts)
-  // Convert bits to bytes (1 byte = 8 bits)
-  //const bytes = bits / 8;
-
-  // Convert bytes to kilobytes (1 KB = 1024 bytes)
-  //const kilobytes = bytes / 1024;
-
-  // Convert kilobytes to megabytes (1 MB = 1024 KB)
-  //const megabytes = kilobytes / 1024;
+  
 
   
 }
